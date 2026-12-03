@@ -1,0 +1,14 @@
+{
+  "name": "swiftparse-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "swiftparse": "./src/index.js"
+  },
+  "description": "Fast zero‑dependency data parsing, serialization and web scraping utility",
+  "author": "Suman Mehta",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
